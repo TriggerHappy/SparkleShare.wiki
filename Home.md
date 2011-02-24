@@ -14,6 +14,8 @@ Welcome to the SparkleShare wiki!
 ### Mac UI
 * Refresh the status item icons
 * Find a way to add SparkleShare to the Finder bookmarks
+* Have little numbered badges indicating changes in the status item menu
+* About dialog
 
 ### Linux UI
 * Merge the webkit branch
