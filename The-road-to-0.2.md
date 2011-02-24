@@ -1,5 +1,3 @@
-## The Road to 0.2
-
 ### Documentation
 * Write some documentation on how to set up your own server.
 
