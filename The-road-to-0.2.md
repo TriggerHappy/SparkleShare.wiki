@@ -3,7 +3,7 @@
 
 ### Backend
 * Set up a free anonymous centralised notification server as a fallback for those without a notification system on their own server
-* Fix memory issues with the event log and big repositories
+* DONE Fix memory issues with the event log and big repositories
 * DONE Make sure polling/notifications work properly (specially after a reconnect)
 * DONE Revisit the change detection algorithm
 * DONE Follow exclude rules
