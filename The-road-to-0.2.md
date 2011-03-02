@@ -15,4 +15,4 @@
 ### Linux UI
 * Merge the webkit branch
 * Make sure the webview based event log still looks native
-* Clean up the HTML for the event log
+* DONE Clean up the HTML for the event log
