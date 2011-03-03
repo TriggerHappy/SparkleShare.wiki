@@ -13,6 +13,7 @@
 * About dialog
 
 ### Linux UI
+* Make sure to re-enable libnotify bubbles
 * Merge the webkit branch
 * Make sure the webview based event log still looks native
 * DONE Clean up the HTML for the event log
