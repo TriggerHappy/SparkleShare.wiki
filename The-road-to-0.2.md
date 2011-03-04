@@ -13,7 +13,7 @@
 * About dialog
 
 ### Linux UI
-* Revisit "Show Notifications" menu item
+* DONE Revisit "Show Notifications" menu item
 * Make sure to re-enable libnotify bubbles
 * Merge the webkit branch
 * Make sure the webview based event log still looks native
