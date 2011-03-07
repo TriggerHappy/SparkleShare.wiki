@@ -8,6 +8,9 @@
 * DONE Revisit the change detection algorithm
 * DONE Follow exclude rules
 
+### Common UI
+* Warn about Git not being installed and inform were to get it
+
 ### Mac UI
 * Refresh the status item icons
 * About dialog
