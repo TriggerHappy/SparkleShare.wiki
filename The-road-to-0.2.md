@@ -11,10 +11,10 @@
 
 ### Common UI
 * About dialog
-* Warn about Git not being installed and inform were to get it
 
 ### Mac UI
 * Refresh the status item icons
+* Warn about Git not being installed and inform were to get it
 
 ### Linux UI
 * Make sure that the Linux UI has the same controller events hooked up as the Mac UI
