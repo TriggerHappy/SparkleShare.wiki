@@ -11,6 +11,8 @@
 
 ### Common UI
 * About dialog
+    * DONE Mac
+    * Linux
 
 ### Mac UI
 * Refresh the status item icons
