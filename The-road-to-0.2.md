@@ -19,9 +19,9 @@
 * DONE Warn about Git not being installed and inform were to get it
 
 ### Linux UI
-* Make sure that the Linux UI has the same controller events hooked up as the Mac UI
-* Make sure to re-enable libnotify bubbles
-* Merge the webkit branch
-* Make sure the webview based event log still looks native
 * DONE Revisit "Show Notifications" menu item
 * DONE Clean up the HTML for the event log
+* DONE Merge the webkit branch
+* Make sure the webview based event log still looks native
+* Make sure that the Linux UI has the same controller events hooked up as the Mac UI
+* Make sure to re-enable libnotify bubbles
