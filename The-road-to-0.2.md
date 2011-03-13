@@ -15,7 +15,7 @@
     * Linux
 
 ### Mac UI
-* Refresh the status item icons
+* DONE Refresh the status item icons
 * DONE Warn about Git not being installed and inform were to get it
 
 ### Linux UI
