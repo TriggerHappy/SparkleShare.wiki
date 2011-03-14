@@ -10,9 +10,9 @@
 * DONE Follow exclude rules
 
 ### Common UI
-* About dialog
+* DONE About dialog
     * DONE Mac
-    * Linux
+    * DONE Linux
 
 ### Mac UI
 * DONE Refresh the status item icons
