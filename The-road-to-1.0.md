@@ -2,7 +2,7 @@
 * Allow plugins for various Git based hosting services
 
 ## Common UI
-* Load new centries whilst scrolling through the log
+* Load new entries whilst scrolling through the log
 
 ## Mac UI
 * Add SparkleShare to the Services menu to check out history of files and copy URLs
