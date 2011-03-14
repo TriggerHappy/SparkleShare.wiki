@@ -24,4 +24,4 @@
 * DONE Merge the webkit branch
 * DONE Make sure the webview based event log still looks native
 * DONE Make sure to re-enable libnotify bubbles
-* Make sure that the Linux UI has the same controller events hooked up as the Mac UI
+* DONE Make sure that the Linux UI has the same controller events hooked up as the Mac UI
