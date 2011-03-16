@@ -16,8 +16,8 @@
 * DONE Load the log in a new thread, showing a spinner
    * DONE Linux
    * DONE Mac
-* Localised dates in event log
-* Prevent horizontal scrolling in event log
+* DONE Localised dates in event log
+* DONE Prevent horizontal scrolling in event log
 * Clean up event log html
 
 ### Mac UI
