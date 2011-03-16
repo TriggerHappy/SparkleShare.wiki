@@ -4,7 +4,7 @@
 ## Common UI
 * Load new entries whilst scrolling through the log
 * Load the log in a new thread, showing a spinner
-   * Linux DONE
+   * DONE Linux
    * Mac
 
 ## Mac UI
