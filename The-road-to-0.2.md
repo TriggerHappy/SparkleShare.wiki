@@ -13,6 +13,9 @@
 * DONE About dialog
     * DONE Mac
     * DONE Linux
+* Localised dates in event log
+* Prevent horizontal scrolling in event log
+* Clean up event log html
 
 ### Mac UI
 * DONE Refresh the status item icons
@@ -20,7 +23,6 @@
 
 ### Linux UI
 * DONE Revisit "Show Notifications" menu item
-* DONE Clean up the HTML for the event log
 * DONE Merge the webkit branch
 * DONE Make sure the webview based event log still looks native
 * DONE Make sure to re-enable libnotify bubbles
