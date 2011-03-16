@@ -3,9 +3,6 @@
 
 ## Common UI
 * Load new entries whilst scrolling through the log
-* DONE Load the log in a new thread, showing a spinner
-   * DONE Linux
-   * DONE Mac
 
 ## Mac UI
 * Add SparkleShare to the Services menu to check out history of files and copy URLs
