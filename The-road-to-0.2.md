@@ -18,7 +18,7 @@
    * DONE Mac
 * DONE Localised dates in event log
 * DONE Prevent horizontal scrolling in event log
-* Clean up event log html
+* DONE Clean up event log html
 
 ### Mac UI
 * DONE Refresh the status item icons
