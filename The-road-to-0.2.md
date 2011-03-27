@@ -1,3 +1,12 @@
+### RC1 bugs to fix
+
+* 95
+* 96
+* 105
+* 106
+* 110
+* 111
+
 ### Documentation
 * Write some documentation on how to set up your own server.
 
