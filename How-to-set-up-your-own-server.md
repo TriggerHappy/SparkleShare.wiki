@@ -46,6 +46,14 @@ and then on the server to add the key to the list of authorized keys
 $ cat YOURNAMEHERE_rsa.pub >> .ssh/authorized_keys
 ```
 
+# Under Solaris 11 Express
+## On the server
+Let's assume you're logged in here as USERNAME and the address for this server is SERVER
+```shell
+$ sudo pkg install developer/versioning/git
+$ git init --bare REPONAME.git
+```
+
 ***
 Existing tutorials
 
