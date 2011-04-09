@@ -54,6 +54,8 @@ $ git init --bare REPONAME.git
 ## On the client(s)
 Do these steps for each client machine you'd like to link to your server
 
+1. Download and install the latest version of git from [[http://code.google.com/p/git-osx-installer/downloads/list?can=3]]. Make sure to make a link to the git binary (follow the readme).
+
 1. Compile and install SparkleShare as described in the README
 
 1. Generate an RSA key pair used to authenticate with the server (instead of using a password):
