@@ -42,7 +42,9 @@ and a Dialog box should appear.
 Let's assume you're logged in here as USERNAME and the address for this server is SERVER
 ```shell
 $ sudo pkg install developer/versioning/git service/network/ssh
-$ git init --bare REPONAME.git
+$ mkdir REPONAME.git
+$ cd REPONAME.git
+$ git-init --bare
 ```
 
 # Under Mac OS X
