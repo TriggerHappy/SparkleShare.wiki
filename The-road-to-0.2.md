@@ -1,11 +1,6 @@
 ### RC1 bugs to fix
 
-* 95
-* 96
-* 105
-* 106
-* 110
-* 111
+[[https://github.com/hbons/SparkleShare/issues?sort=created&direction=desc&state=open&page=1&milestone=1]]
 
 ### Documentation
 * Write some documentation on how to set up your own server.
