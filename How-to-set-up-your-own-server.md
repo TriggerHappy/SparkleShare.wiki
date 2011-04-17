@@ -48,12 +48,9 @@ The Solaris 11 git package is very old and doesn't appear to work with sparklesh
 $ wget http://kernel.org/pub/software/scm/git/git-1.7.4.4.tar.bz2
 $ tar xvjf git-1.7.4.4.tar.bz2
 $ cd git-1.7.4.4
-$ ./configure
+$ ./configure --prefix=/usr
 $ make
-```
-make install doesn't appear to work properly here so just copy the git binary to somewhere in your path (ex. /usr/bin)
-```shell
-$ cp git /usr/bin/git
+$ sudo make install
 ```
 now make the repository
 ```shell
