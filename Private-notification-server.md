@@ -10,20 +10,20 @@ It’s not massively crucial that any system be highly reliable – missing the 
 
 There are a number of different ways of doing this, but what we want to optimise for are:
 
-    ease of use. Should be easy to set up and administer, ideally on some forms of shared hosting.
-    low overhead. The system should be event-driven and not burdensome in terms of memory/cpu time.
+* ease of use. Should be easy to set up and administer, ideally on some forms of shared hosting.
+* low overhead. The system should be event-driven and not burdensome in terms of memory/cpu time.
 
 Ideally, we'd also like a one-size-fits-all solution: although it would be possible to back-end to several different mechanisms, we don’t want to go down some rabbit hole of configuration possibilities.
 
 ## Options
 
-    XMPP. Essentially a perfect solution, running XMPP servers is quite complex. Bit over-engineered for this. [T]
-    RabbitMQ. More low-level than XMPP, would be more complex to write. Complex to admin. [T]
-    0MQ. Again low-level, but small and sexy. Not broadly deployed yet. [T]
-    COMET. Could write something in PHP, uses standard HTTP ports. Pretty massive overhead though.
-    Websockets. Ideal. No-one supports it though.
-    IRC. Complex to admin security-wise. [T]
-    UDP punching. Firewall issues well-known, STUN method widely reliable. Would need custom server, but would be nice and simple.
+* XMPP. Essentially a perfect solution, running XMPP servers is quite complex. Bit over-engineered for this. [T]
+* RabbitMQ. More low-level than XMPP, would be more complex to write. Complex to admin. [T]
+* 0MQ. Again low-level, but small and sexy. Not broadly deployed yet. [T]
+* COMET. Could write something in PHP, uses standard HTTP ports. Pretty massive overhead though.
+* Websockets. Ideal. No-one supports it though.
+* IRC. Complex to admin security-wise. [T]
+* UDP punching. Firewall issues well-known, STUN method widely reliable. Would need custom server, but would be nice and simple.
 
 Options marked with [T] rely on TCP sockets on ports that may not be open, particularly in a corporate context.
 
