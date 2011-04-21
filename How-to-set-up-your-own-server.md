@@ -43,9 +43,9 @@ Let's assume you're logged in here as USERNAME and the address for this server i
 ```shell
 $ sudo pkg install service/network/ssh
 ```
-The Solaris 11 git package is very old and doesn't appear to work with sparkleshare so we have to compile from source. Go to [[http://git-scm.com/]] and download the latest stable source code.
+The Solaris 11 git package is very old and doesn't appear to work with sparkleshare so we have to compile from source. Go to [[http://git-scm.com/]] and download the latest stable source code, as of 04/20/2011 this is 1.7.4.5.
 ```shell
-$ wget http://kernel.org/pub/software/scm/git/git-1.7.4.4.tar.bz2
+$ wget http://kernel.org/pub/software/scm/git/git-1.7.4.5.tar.bz2
 $ tar xvjf git-1.7.4.4.tar.bz2
 $ cd git-1.7.4.4
 $ ./configure --prefix=/usr
