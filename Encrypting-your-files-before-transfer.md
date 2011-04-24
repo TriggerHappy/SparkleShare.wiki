@@ -26,7 +26,7 @@ echo "* filter=crypto" >> .gitattributes
 ```
 
 All done!
-Add some files and they should be garbled on the server.
+Add some files and they should appear garbled on the server.
 
 
 ## Adding more clients
