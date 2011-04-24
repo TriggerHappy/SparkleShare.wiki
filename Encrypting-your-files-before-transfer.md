@@ -25,7 +25,8 @@ Tell git to run all files through the filter:
 echo "* filter=crypto" >> .gitattributes
 ```
 
-All done! Add some files and see what happened to the files on the server.
+All done!
+Add some files and they should be garbled on the server.
 
 
 ## Adding more clients
@@ -44,3 +45,5 @@ Finally, checkout the files again with the filter set up:
 ```shell
 git checkout HEAD
 ```
+
+Done! Enjoy your privacy. :)
