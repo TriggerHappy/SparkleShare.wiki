@@ -1,10 +1,11 @@
 Welcome to the SparkleShare wiki!
 
-
+# Deployment
 * [[How to set up your own server]]
 * [[Private notification server]]
 * [[Encrypting your files before transfer]]
 
+# Development
 * [[The Road to 0.2]]
 * [[The Road to 1.0]]
 * [[The Road to 2.0]]
