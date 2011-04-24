@@ -12,17 +12,15 @@ cd ~/SparkleShare/secrets
 echo your_password > .git/password
 ```
 
-Configure the folder:
-
-```shell
-echo "* filter=crypto" > .gitattributes
-git config filter.crypto.smudge "gpg -q --batch --no-tty --passphrase=test --no-mdc-warning"
-git config filter.crypto.clean "gpg -q --batch --no-tty --passphrase=test -c"
-```
-
-Add the following lines to ~/SparkleShare/secrets/.git/config:
+Set up a filter for git to pass files through by adding the following lines to ~/SparkleShare/secrets/.git/config:
 ```shell
 [filter "crypto"]
 	smudge = gpg -q --batch --no-tty --passphrase `cat .git/password` --no-mdc-warning
 	clean  = gpg -q --batch --no-tty --passphrase `cat .git/password` -c
 ```
+
+Tell git to run all files through the filter:
+```shell
+echo "* filter=crypto" >> .gitattributes
+```
+
