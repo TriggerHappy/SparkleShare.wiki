@@ -1,6 +1,8 @@
-If you feel like using your own private server for your work isn't quite secure enough, you can apply this little hack using GPG to encrypt your files with a password before they're send over the the server. If this feature will prove itself useful enough it will be integrated into SparkleShare.
+If you feel like using your own private server for your work isn't quite secure enough, you can apply this little hack using GPG to encrypt your files with a password before they're send over the the server.
 
 **Please be aware that this method is very inefficient, as you will lose the benefits of git's effective packing of files, but it does provide you more privacy on the server side. Also, this method does not encrypt filenames. Pick a strong password that is not easy to crack using brute force. If you forget your password, there's no way to get the contents of your files back, so be careful.**
+
+If this feature will prove itself useful enough it will be integrated into SparkleShare.
 
 ## Setting up
 
