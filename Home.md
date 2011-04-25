@@ -9,3 +9,6 @@ Welcome to the SparkleShare wiki!
 * [[The Road to 0.2]]
 * [[The Road to 1.0]]
 * [[The Road to 2.0]]
+
+# Misc
+* [[Cool-things-to-do-with-SparkleShare]]
