@@ -24,6 +24,7 @@ Ideally, we'd also like a one-size-fits-all solution: although it would be possi
 * Websockets. Ideal. No-one supports it though.
 * IRC. Complex to admin security-wise. [T]
 * UDP punching. Firewall issues well-known, STUN method widely reliable. Would need custom server, but would be nice and simple.
+* WebDAV Maybe not ideal function wise, but HTTP on port 80 should not pose a problem for firewalls.
 
 Options marked with [T] rely on TCP sockets on ports that may not be open, particularly in a corporate context.
 
