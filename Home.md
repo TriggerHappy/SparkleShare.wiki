@@ -11,4 +11,4 @@ Welcome to the SparkleShare wiki!
 * [[The Road to 2.0]]
 
 # Misc
-* [[Cool-things-to-do-with-SparkleShare]]
+* [[Cool things to do with SparkleShare]]
