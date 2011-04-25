@@ -10,5 +10,5 @@ Welcome to the SparkleShare wiki!
 * [[The Road to 1.0]]
 * [[The Road to 2.0]]
 
-# Misc
+# Distraction
 * [[Cool things to do with SparkleShare]]
