@@ -14,11 +14,11 @@ Users
 * remove a user
 
 Remote Folders
-* add a remote folder
-* add a user to a remote folder
-* remove a user from a remote folder
-* remove a remote folder
-* get remote folder info
+* * add a remote folder
+* * add a user to a remote folder
+* * remove a user from a remote folder
+* * remove a remote folder
+* * get remote folder info
 
 Files
 * get file list
