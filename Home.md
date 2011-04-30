@@ -4,6 +4,7 @@ Welcome to the SparkleShare wiki!
 * [[How to set up your own server]]
 * [[Private notification server]]
 * [[Encrypting your files before transfer]]
+* [[User icons]]
 
 # Development
 * [[The Road to 0.2]]
