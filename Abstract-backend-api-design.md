@@ -22,7 +22,6 @@ public bool IsBuffering { get; };
 
 public abstract void SyncDown ();
 public abstract void SyncUp ();
-public abstract void SyncDown ();
 
 public abstract bool CheckForLocalChanges ();
 public abstract bool CheckForRemoteChanges ();
