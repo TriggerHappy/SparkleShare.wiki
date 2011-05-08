@@ -1,5 +1,6 @@
 This is a draft API design for SparkleLib.SparkleRepo, so different backends and frontends can be easily implemented.
 ***
+```shell
 public SparkleRepo (string path);
 
 public readonly string Name;
@@ -37,7 +38,7 @@ public event SyncDownFinished;
 public event SyncDownFailed;
 
 public abstract List<ChangeSet> GetChangeSets (int count);
-
+```
 
 This is a draft API design for SparkleLib.SparkleFetcher, so different backends and frontends can be easily implemented.
 ***
