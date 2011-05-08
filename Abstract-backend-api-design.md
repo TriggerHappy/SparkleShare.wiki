@@ -42,6 +42,7 @@ public abstract List<ChangeSet> GetChangeSets (int count);
 
 This is a draft API design for SparkleLib.SparkleFetcher, so different backends and frontends can be easily implemented.
 ***
+```shell
 public SparkleFetcher (string url, string target_folder);
 
 public void Start ();
@@ -49,3 +50,4 @@ public void Start ();
 public event Started;
 public event Finished;
 public event Failed;
+```
