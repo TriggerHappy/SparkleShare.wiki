@@ -37,6 +37,8 @@ public event SyncDownFinished;
 public event SyncDownFailed;
 
 public abstract List<ChangeSet> GetChangeSets (int count);
+
+public static bool IsRepo ();
 ```
 
 This is a draft API design for SparkleLib.SparkleFetcher, so different backends and frontends can be easily implemented.
