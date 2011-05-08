@@ -46,7 +46,7 @@ This is a draft API design for SparkleLib.SparkleFetcher, so different backends 
 ```shell
 public SparkleFetcher (string url, string target_folder);
 
-public void Start ();
+public abstract bool Start ();
 
 public event Started;
 public event Finished;
