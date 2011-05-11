@@ -35,3 +35,7 @@ It should be clear that this wouldn’t be an information backchannel of any sor
 Clients could be simply receive-only. Servers could generate events with post-commit (or similar) hooks, which would be a nice reliable way of ensuring the data is really there before the signal goes out. This would mean that there would need to be some simple way of plugging the system into the server-side, though.
 
 A tweak on the protocol might be to think about how a client would function connected to a server with multiple shares. Ideally you want to be able to receive events from any of those shares on a single channel; this would require a couple more “variables” in order to differentiate events about different shares, and would be easier to implement with some systems than others.
+
+###git server based protocol
+The git server could have a post commit hook that pushes a notification to the clients. Something similar to [[https://git.wiki.kernel.org/index.php/Interfaces,_frontends,_and_tools#git-notify]]
+This would be really nice because it would allow all sparkleshare clients to respond to repo changes caused by a push from anywhere. This seems to be a good solution for a self hosted git-server. Does gitorius or github support anything like this?
