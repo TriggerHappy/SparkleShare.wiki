@@ -7,6 +7,7 @@ Welcome to the SparkleShare wiki!
 * [[User icons]]
 
 # Development
+* [[Notification System Changes]]
 * [[Web API design]]
 * [[Abstract Backend API design]]
 * [[The Road to 0.2]]
