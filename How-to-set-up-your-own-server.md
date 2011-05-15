@@ -12,6 +12,7 @@ $ git init --bare REPONAME.git
 $ wget https://github.com/downloads/hbons/SparkleShare/sparkleshare-0.2-rc1.tar.gz --no-check-certificate
 $ tar xvf sparkleshare-0.2-rc1.tar.gz
 $ rm sparkleshare-0.2-rc1.tar.gz
+
 $ mv sparkleshare-0.2-rc1 sparkleshare
 
 ## On the client(s)
