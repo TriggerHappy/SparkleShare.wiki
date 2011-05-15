@@ -8,9 +8,11 @@ Let's assume you're logged in here as USERNAME and the address for this server i
 $ sudo apt-get install git-core openssh-server
 $ git init --bare REPONAME.git
 ```
-# Under RHEL/Centos
+# Under RHEL/CentOS
 $ wget https://github.com/downloads/hbons/SparkleShare/sparkleshare-0.2-rc1.tar.gz --no-check-certificate
+
 $ tar xvf sparkleshare-0.2-rc1.tar.gz
+
 $ rm sparkleshare-0.2-rc1.tar.gz
 
 $ mv sparkleshare-0.2-rc1 sparkleshare
