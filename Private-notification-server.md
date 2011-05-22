@@ -38,4 +38,4 @@ A tweak on the protocol might be to think about how a client would function conn
 
 ###git server based protocol
 The git server could have a post commit hook that pushes a notification to the clients. Something similar to [[https://git.wiki.kernel.org/index.php/Interfaces,_frontends,_and_tools#git-notify]]
-This would be really nice because it would allow all sparkleshare clients to respond to repo changes caused by a push from anywhere. This seems to be a good solution for a self hosted git-server. Does gitorius or github support anything like this?
+This would be really nice because it would allow all sparkleshare clients to respond to repo changes caused by a push from anywhere. This seems to be a good solution for a self hosted git-server. Does gitorius or github support anything like this? (Question: How do you solve the main issue: contacting clients behind a NAT or firewall?)
