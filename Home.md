@@ -9,6 +9,7 @@ Welcome to the SparkleShare wiki!
 # Development
 * [[Notification System Changes]]
 * [[Web API design]]
+* [[Mercurial backend]]
 * [[Abstract Backend API design]]
 * [[The Road to 0.2]]
 * [[The Road to 1.0]]
