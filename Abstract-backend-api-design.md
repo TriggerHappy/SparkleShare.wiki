@@ -1,48 +1,51 @@
-This is a draft API design for SparkleLib.SparkleRepo, so different backends and frontends can be easily implemented.
-***
-```shell
-public SparkleRepo (string path);
+Current API implementation:
 
-public readonly string Name;
-public readonly string RemoteName;
-public readonly string Domain;
-public readonly string Description;
-public readonly string LocalPath;
-public readonly string RemoteUrl;
-public readonly string UserName;
-public readonly string UserEmail;
+```
+        public readonly SparkleBackend Backend;
+        public readonly string LocalPath;
+        public readonly string Name;
+        public string RemoteName { get }
+        public bool IsBuffering { get; }
+        public bool IsPolling { get; }
+        public bool ServerOnline { get; }
+        public SyncStatus Status { get; }
+        public string Domain { get; }
+        public void Dispose ()
+        public void DisableWatching ()
+        public void EnableWatching ()
+        protected void OnConflictResolved ()
 
-public string Revision { get; };
-public bool HasUnsyncedChanges { get; };
-public bool IsSyncing { get; };
-public bool IsSyncingUp { get; };
-public bool IsSyncingDown { get; };
-public bool IsPolling { get; };
-public bool IsBuffering { get; };
+        public delegate void SyncStatusChangedEventHandler (SyncStatus new_status);
+        public event SyncStatusChangedEventHandler SyncStatusChanged;
 
-public abstract void SyncDown ();
-public abstract void SyncUp ();
+        public delegate void NewChangeSetEventHandler (SparkleChangeSet change_set, string source_path);
+        public event NewChangeSetEventHandler NewChangeSet;
 
-public abstract bool CheckForLocalChanges ();
-public abstract bool CheckForRemoteChanges ();
+        public delegate void ConflictResolvedEventHandler ();
+        public event ConflictResolvedEventHandler ConflictResolved;
 
-public event LocalChangesDetected;
-public event NoLocalChangesDetected;
-public event RemoteChangesDetected;
-public event SyncUpStarted;
-public event SyncUpFinished;
-public event SyncUpFailed;
-public event SyncDownStarted;
-public event SyncDownFinished;
-public event SyncDownFailed;
+        public delegate void ChangesDetectedEventHandler ();
+        public event ChangesDetectedEventHandler ChangesDetected;
 
-public abstract List<ChangeSet> GetChangeSets (int count);
+        public abstract bool AnyDifferences { get; }
+        public abstract string Identifier { get; }
+        public abstract string CurrentRevision { get; }
+        public abstract bool SyncUp ();
+        public abstract bool SyncDown ();
+        public abstract bool HasUnsyncedChanges { get; set; }
 
-public static bool IsRepo (string path);
+        public virtual bool CheckForRemoteChanges ()
+        public virtual List<SparkleChangeSet> GetChangeSets (int count)
+        public virtual bool UsesNotificationCenter { get; }
+        public virtual void CreateInitialChangeSet ()
 ```
 
-Suggestion for a slightly different way of designing the API.
 
+
+
+
+This is a draft API design for SparkleLib.SparkleRepo, so different backends and frontends can be easily implemented.
+***
 ```
 class SparkleRepo {
 	public static bool IsRepo (string path);
