@@ -27,12 +27,13 @@ Current API implementation:
         public delegate void ChangesDetectedEventHandler ();
         public event ChangesDetectedEventHandler ChangesDetected;
 
-        public abstract bool AnyDifferences { get; }
-        public abstract string Identifier { get; }
-        public abstract string CurrentRevision { get; }
-        public abstract bool SyncUp ();
-        public abstract bool SyncDown ();
-        public abstract bool HasUnsyncedChanges { get; set; }
+        // Methods that need to be implemented
+        **public abstract bool AnyDifferences { get; }**
+        **public abstract string Identifier { get; }**
+        **public abstract string CurrentRevision { get; }**
+        **public abstract bool SyncUp ();**
+        **public abstract bool SyncDown ();**
+        **public abstract bool HasUnsyncedChanges { get; set; }**
 
         public virtual bool CheckForRemoteChanges ()
         public virtual List<SparkleChangeSet> GetChangeSets (int count)
