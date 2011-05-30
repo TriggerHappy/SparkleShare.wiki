@@ -5,6 +5,7 @@
 * Load new entries whilst scrolling through the log
 
 ## Mac UI
+* Translations
 * Add SparkleShare to the Services menu to check out history of files and copy URLs
 * **DONE** Use Growl notifications 
 * Find a way to add SparkleShare to the Finder bookmarks
