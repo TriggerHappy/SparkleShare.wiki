@@ -1,8 +1,15 @@
 ### Backend
 * Allow plugins for various Git based hosting services
+* **DONE** Allow different backends
+* Support a new backend that focuses more on space efficiency instead of history (SFTP/Unison/rsync/git-annex to be decided)
+* Have a more robust notification system. Possibly using XMPP (possibly http://www.zeromq.org/intro:read-the-manual) or Telepathy. Experimentation with 0mq and tcp is going on here: https://github.com/alexhudson/SparkleShare-Server-RnD
+
 
 ## Common UI
-* Load new entries whilst scrolling through the log
+* Aggregate all logs into one window with the ability to filter. Different colours for every folder event.
+* Load new entries whilst scrolling through the log.
+* Integrated messaging system like http://frenzyapp.com/
+* Emblems on files in the file manager to indicate sync status.
 
 ## Mac UI
 * Translations
