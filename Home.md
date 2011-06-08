@@ -7,13 +7,11 @@ Welcome to the SparkleShare wiki!
 * [[User icons]]
 
 # Development
+* [[The Road to 1.0]]
 * [[Notification System Changes]]
 * [[Web API design]]
 * [[Mercurial backend]]
 * [[Abstract Backend API design]]
-* [[The Road to 0.2]]
-* [[The Road to 1.0]]
-* [[The Road to 2.0]]
 
 # Distraction
 * [[Cool things to do with SparkleShare]]
