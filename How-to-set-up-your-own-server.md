@@ -113,4 +113,4 @@ Existing tutorials
 * [[http://www.hackido.com/2010/01/installing-git-on-server-ubuntu-or.html]]
 * [[http://www.webupd8.org/2011/03/set-up-sparkleshare-with-your-own.html]]
 * [[http://is101507.students.fhstp.ac.at/?p=33]]
-* German Tutorial: [[http://www.thelightmaker.de/knowledge_base/software/sparkleshare]
+* German Tutorial: [[http://www.thelightmaker.de/knowledge_base/software/sparkleshare]]
