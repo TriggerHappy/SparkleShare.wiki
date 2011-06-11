@@ -10,6 +10,6 @@ Merge-Conflicts/2011-03-15/folder-file.txt/B/file.txt
 Merge-Conflicts/2011-05-10/web-index.html/A/index.html  
 Merge-Conflicts/2011-05-10/web-index.html/B/index.html  
   
-When a user notices the removal of a file into the Merge-Conflicts directory, the resolution of the merge is achieved by dragging the correct file back into it's correct location within the SparkleShare/ directory. 
+When a user notices the removal of a file into the Merge-Conflicts directory, the resolution of the conflict is achieved by dragging the correct file back into it's correct location within the SparkleShare/ directory. 
 
-No data is lost as all hosts retain a local time-ordered copy of conflicted data. The process facilitates file system organisation and decreases redundancy/confusion with a contextual timeline narrative for modified files.
+No data is lost as all hosts retain a local time-ordered copy of conflicted data. The process facilitates file system organisation and decreases redundancy/confusion with a contextual timeline narrative for modified files. 
