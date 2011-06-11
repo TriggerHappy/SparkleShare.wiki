@@ -12,6 +12,7 @@ Welcome to the SparkleShare wiki!
 * [[Web API design]]
 * [[Mercurial backend]]
 * [[Abstract Backend API design]]
+* [[Merge Conflict Workflow]]
 
 # Distraction
 * [[Cool things to do with SparkleShare]]
