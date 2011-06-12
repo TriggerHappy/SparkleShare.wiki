@@ -9,6 +9,8 @@ $ sudo apt-get install git-core openssh-server
 $ git init --bare REPONAME.git
 ```
 ## On the client(s)
+
+Consider checking if you have git (git-core) installed. 
 Do these steps for each client machine you'd like to link to your server
 
 1. Compile and install SparkleShare as described in the README 
