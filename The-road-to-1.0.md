@@ -19,4 +19,4 @@
 * Have little numbered badges indicating changes in the status item menu
 
 ## Linux UI
-* Integrate into GNOME Shell and **DONE **Unity
+* Integrate into GNOME Shell and **DONE** Unity
