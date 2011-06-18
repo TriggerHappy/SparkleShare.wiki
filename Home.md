@@ -1,5 +1,8 @@
 Welcome to the SparkleShare wiki!
 
+# Windows
+* [[building on windows|windows]]
+
 # Deployment
 * [[How to set up your own server]]
 * [[Private notification server]]
