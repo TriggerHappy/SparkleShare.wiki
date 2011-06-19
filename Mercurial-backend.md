@@ -1,1 +1,0 @@
-SparkleShare now also has a Mercurial backend. You can activate it by appending ".hg" when adding a new remote folder through the setup dialog. But as Git is superior to Mercurial in almost every way, I won't spend much time on it fixing bugs and hope that someone will step up to maintain the Mercurial backend, which can be found in SparkleLib/Hg.
