@@ -11,7 +11,7 @@
 
         md \projects
         cd \projects
-        git clone -b win2 git://github.com/wimh/SparkleShare.git
+        git clone -b windows git://github.com/wimh/SparkleShare.git
         cd SparkleShare
         git submodule update --init
 
