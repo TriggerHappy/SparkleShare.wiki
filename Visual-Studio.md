@@ -1,7 +1,6 @@
 # Visual Studio
 
-## Visual Studio 2010
-
+Visual Studio 2010
 (todo)
 
 ## Visual Studio 2008
