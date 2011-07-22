@@ -1,10 +1,12 @@
+# Visual Studio
 
-# Visual Studio 2010
+## Visual Studio 2010
 
+(todo)
 
-# Visual Studio 2008
+## Visual Studio 2008
 
-## Text Editor options
+### Text Editor options
 
 Change these settings (Tools/Options/Text Editor/C#/Formatting)
 
