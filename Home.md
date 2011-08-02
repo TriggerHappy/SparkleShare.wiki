@@ -24,7 +24,7 @@ SparkleShare is being ported to windows. currently basic functionality is availa
 
 * `C:\projects\SparkleShare\bin` should now contain `SparkleLib.dll` and `SparkleShare.exe`
 
-On windows 7 x64 and possibly other x64 windows versions it is possible for an exception to be thrown at startup. To solve that execute `CorFlags.exe /32BIT+ C:\projects\SparkleShare\\SparkleShare.exe`, see [[Issue #3|https://github.com/wimh/SparkleShare/issues/3#issuecomment-1488983]].
+On windows 7 x64 and possibly other x64 windows versions it is possible for an exception to be thrown at startup. To solve that execute `CorFlags.exe /32BIT+ C:\projects\SparkleShare\bin\SparkleShare.exe`, see [[Issue #3|https://github.com/wimh/SparkleShare/issues/3#issuecomment-1488983]].
 
 # running
 
