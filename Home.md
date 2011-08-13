@@ -29,7 +29,7 @@ SparkleShare is being ported to windows. currently basic functionality is availa
 
 # running
 
-* start `C:\msysgit\msysgit\git-cmd.bat` and execute 
+* start `C:\msysgit\git-cmd.bat` and execute 
 
         ssh-keygen -t rsa -C "your_email@youremail.com"
 
@@ -48,6 +48,5 @@ SparkleShare is being ported to windows. currently basic functionality is availa
   * Enter the git servername and path on the server to add a repository
 
 # Notes
-* Instead of downloading an old binary version of Meebey.SmartIrc4net, it is also probably better to build it from sourcecode, but that requires some additional dependencies.
-* MonoDevelop 2.6 is required because version 2.4 has a bug in TextTransform.exe when including files.
-* MonoDevelop is not required at all when you have visual studio 2008 or 2010 installed, except the Express edition because it does not include TextTransform.exe.
+* Instead of downloading binary versions of Meebey.SmartIrc4net and CefSharp, it is also probably better to build it from sourcecode.
+* Dotnet framwork 4 is required during build, the final executable should require dotnet 3.5.
