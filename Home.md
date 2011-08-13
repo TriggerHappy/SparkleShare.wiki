@@ -2,12 +2,11 @@ SparkleShare is being ported to windows. currently basic functionality is availa
 
 # build on windows
 
-* install dotNetFramework [[3.5|http://www.microsoft.com/download/en/details.aspx?id=22]] and [[4.0|http://www.microsoft.com/download/en/details.aspx?id=17851]] (if not installed yet)
+* install dotNetFramework [[4.0|http://www.microsoft.com/download/en/details.aspx?id=17851]] (if not installed yet)
 * install [[msysGit PortableGit-1.7.4|http://msysgit.googlecode.com/files/PortableGit-1.7.4-preview20110204.7z]]
   *  rename the .7z file to .exe, execute and extract to C:\msysgit
-* install gtk-sharp version [[2.12.10|http://ftp.novell.com/pub/mono/gtk-sharp/gtk-sharp-2.12.10.win32.msi]]
-* install [[MonoDevelop|http://monodevelop.com/Download]] version 2.6.b3
-* start `C:\msysgit\msysgit\git-cmd.bat` and execute:
+
+* start `C:\msysgit\git-cmd.bat` and execute:
 
         md \projects
         cd \projects
@@ -16,15 +15,17 @@ SparkleShare is being ported to windows. currently basic functionality is availa
         git submodule update --init
 
 * download [[SmartIrc4net-0.4.0.bin.zip|http://sourceforge.net/projects/smartirc4net/files/SmartIrc4net/0.4.0/SmartIrc4net-0.4.0.bin.zip/download]]
-* copy `Meebey.SmartIrc4net.dll` and `Meebey.SmartIrc4net.xml` from the zip file in `bin\release` to `C:\projects\SparkleShare\bin` (create that directory if it does not exist)
-* continue in the git-cmd.bat window
+  * copy `Meebey.SmartIrc4net.dll` and `Meebey.SmartIrc4net.xml` from the zip file in `bin\release` to `C:\projects\SparkleShare\bin` (create that directory if it does not exist)
 
-        cd sparkleshare\windows
-        %SystemRoot%\Microsoft.NET\Framework\v3.5\MSBuild.exe /p:Configuration=Release /p:Platform="Any CPU" SparkleShare.sln
+* Download [[CefSharp-0.3.1.7z|https://github.com/downloads/chillitom/CefSharp/CefSharp-0.3.1.7z]]
+  * copy `avcodec-52.dll`, `avformat-52.dll`, `avutil-50.dll`, `CefSharp.dll`, `icudt42.dll` and `libcef.dll` from the 7z file in `CefSharp-0.3.1\Release\` to `C:\projects\SparkleShare\bin`
+  * (use [[7-zip|http://www.7-zip.org/download.html]] to extract files from a .7z file)
+
+* continue in the git-cmd.bat window and execute
+
+        sparkleshare\windows\build.cmd
 
 * `C:\projects\SparkleShare\bin` should now contain `SparkleLib.dll` and `SparkleShare.exe`
-
-On windows 7 x64 and possibly other x64 windows versions it is possible for an exception to be thrown at startup. To solve that execute `CorFlags.exe /32BIT+ C:\projects\SparkleShare\bin\SparkleShare.exe`, see [[Issue #3|https://github.com/wimh/SparkleShare/issues/3#issuecomment-1488983]].
 
 # running
 
