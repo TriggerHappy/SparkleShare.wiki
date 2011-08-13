@@ -1,5 +1,5 @@
 * notifications (default or [[http://www.codeproject.com/KB/miscctrl/taskbarnotifier.aspx]]?)
-* (optionally) hide the console window
+* (optionally) hide the console window (or use [[http://logging.apache.org/log4net/]]?)
 * add notes in recent events
 * more info in add remote folder
 * translations ([[http://code.google.com/p/gettext-cs-utils/]]?)
