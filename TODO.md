@@ -1,4 +1,4 @@
-* notifications
+* notifications (default or [[http://www.codeproject.com/KB/miscctrl/taskbarnotifier.aspx]]?)
 * (optionally) hide the console window
 * add notes in recent events
 * more info in add remote folder
