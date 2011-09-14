@@ -29,12 +29,15 @@ SparkleShare is being ported to windows. currently basic functionality is availa
 
 # running
 
-* start `C:\msysgit\git-cmd.bat` and execute 
+I think this is no longer necessary since SparkleShare now generates a key for you:
 
-        ssh-keygen -t rsa -C "your_email@youremail.com"
+> * start `C:\msysgit\git-cmd.bat` and execute 
+>
+>        ssh-keygen -t rsa -C "your_email@youremail.com"
+>
+>  * when it asks for a location to save the key, just press enter to use the default location
+>  * do not enter a passphrase (press enter twice)
 
-  * when it asks for a location to save the key, just press enter to use the default location
-  * do not enter a passphrase (press enter twice)
 * copy the public key to your git server. Depending on the server, the command can look like this:
 
         cat ~/.ssh/id_rsa.pub | ssh git@servername "cat - >> ~/.ssh/authorized_keys"
