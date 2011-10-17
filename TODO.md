@@ -7,10 +7,10 @@
 * add notes in recent events
 * more info in add remote folder
 * translations ([[http://code.google.com/p/gettext-cs-utils/]]?)
-* installer ([[http://wix.codeplex.com/]])
+* installer ([[https://github.com/TriggerHappy/SparkleShare/tree/windows-installer]])
 * run at startup
 * description how to build dependencies ([[http://sourceforge.net/projects/smartirc4net/]] and [[https://github.com/chillitom/CefSharp]] or [[https://github.com/ataranto/CefSharp]])
 * verify handling of problematic characters in username/email (' \ / : * ? " < > | ')
 * verify handling of Unicode characters
 * documentation about the sourcecode like structural sketches or presentations
-* determine what to do with GIT_SSH (see https://github.com/wimh/SparkleShare/pull/11)
+* determine what to do with GIT_SSH (see [[https://github.com/wimh/SparkleShare/pull/11]])
