@@ -13,3 +13,4 @@
 * verify handling of problematic characters in username/email (' \ / : * ? " < > | ')
 * verify handling of Unicode characters
 * documentation about the sourcecode like structural sketches or presentations
+* determine what to do with GIT_SSH (see https://github.com/wimh/SparkleShare/pull/11)
