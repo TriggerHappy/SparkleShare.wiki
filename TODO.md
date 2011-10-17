@@ -1,3 +1,5 @@
+* implement tutorial page
+* implement plug-ins (add folder)
 * search for msysgit in different places (`c:\msysgit`, `c:\msysgit\msysgit`, `c:\program files\msysgit`, `c:\program files (x86)\msysgit`)
 * be able to use cygwin instead of msysgit
 * notifications (default or [[http://www.codeproject.com/KB/miscctrl/taskbarnotifier.aspx]]?)
