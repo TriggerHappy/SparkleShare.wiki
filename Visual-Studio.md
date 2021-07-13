@@ -2,7 +2,7 @@
 
 Visual Studio 2010
 (todo)
-this is my edit 
+
 
 ## Visual Studio 2008
 
